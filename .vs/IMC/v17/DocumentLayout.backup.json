@@ -1,0 +1,72 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ProgramacionVisual\\IMC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BA1E8CCF-0012-46A2-8B93-181FC6379961}|IMC\\IMC.csproj|D:\\ProgramacionVisual\\IMC\\imc\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BA1E8CCF-0012-46A2-8B93-181FC6379961}|IMC\\IMC.csproj|solutionrelative:imc\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA1E8CCF-0012-46A2-8B93-181FC6379961}|IMC\\IMC.csproj|d:\\programacionvisual\\imc\\imc\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA1E8CCF-0012-46A2-8B93-181FC6379961}|IMC\\IMC.csproj|solutionrelative:imc\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA1E8CCF-0012-46A2-8B93-181FC6379961}|IMC\\IMC.csproj|D:\\ProgramacionVisual\\IMC\\imc\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA1E8CCF-0012-46A2-8B93-181FC6379961}|IMC\\IMC.csproj|solutionrelative:imc\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\ProgramacionVisual\\IMC\\IMC\\Form1.cs",
+              "RelativeDocumentMoniker": "IMC\\Form1.cs",
+              "ToolTip": "D:\\ProgramacionVisual\\IMC\\IMC\\Form1.cs",
+              "RelativeToolTip": "IMC\\Form1.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAYwJQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T19:25:20.959Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\ProgramacionVisual\\IMC\\IMC\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "IMC\\Form1.Designer.cs",
+              "ToolTip": "D:\\ProgramacionVisual\\IMC\\IMC\\Form1.Designer.cs",
+              "RelativeToolTip": "IMC\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T20:33:47.575Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\ProgramacionVisual\\IMC\\IMC\\Form1.cs",
+              "RelativeDocumentMoniker": "IMC\\Form1.cs",
+              "ToolTip": "D:\\ProgramacionVisual\\IMC\\IMC\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "IMC\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T19:14:37.928Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
